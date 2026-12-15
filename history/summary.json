@@ -9,7 +9,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "43.27%",
+    "uptimeYear": "43.24%",
     "time": 4147,
     "timeDay": 0,
     "timeWeek": 0,
@@ -81,7 +81,7 @@
       "2026-07-02": 1440,
       "2026-07-01": 1440,
       "2026-06-30": 1082,
-      "2026-12-15": 999,
+      "2026-12-15": 1140,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -299,10 +299,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.proeducer.com.ico",
     "slug": "proeducer",
     "status": "down",
-    "uptime": "60.81%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "96.35%",
+    "uptime": "60.80%",
+    "uptimeDay": "90.16%",
+    "uptimeWeek": "98.59%",
+    "uptimeMonth": "96.02%",
     "uptimeYear": "47.87%",
     "time": 1173,
     "timeDay": 0,
@@ -511,7 +511,7 @@
       "2026-11-21": 471,
       "2026-12-04": 431,
       "2026-12-03": 112,
-      "2026-12-15": 0
+      "2026-12-15": 142
     }
   }
 ]
